@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cicaku Cake – Sweet Pink Aesthetic</title>
+
+  <!-- TAILWIND -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gradient-to-b from-pink-50 to-white overflow-x-hidden">
+
+  <!-- ANIMATED BACKGROUND (CANVAS) -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- INTRO LOADING -->
+  <div class="intro fixed inset-0 flex justify-center items-center bg-pink-300 z-[999]">
+    <img src="img/logo.gif" class="w-32 h-32 animate-bounce" />
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full backdrop-blur bg-white/60 px-6 py-4 z-50 flex justify-between items-center">
+    <div class="text-2xl font-bold text-pink-500 animate-pulse">Cicaku Cake</div>
+
+    <ul class="flex gap-6 text-gray-600 font-medium">
+      <li><a href="#home" class="hover:text-pink-500">Home</a></li>
+      <li><a href="#about" class="hover:text-pink-500">Tentang</a></li>
+      <li><a href="#menu" class="hover:text-pink-500">Menu</a></li>
+      <li><a href="#gallery" class="hover:text-pink-500">Gallery</a></li>
+      <li><a href="#contact" class="hover:text-pink-500">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <header id="home" class="relative h-screen overflow-hidden">
+  <!-- FONT AWESOME ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <!-- PARALLAX -->
+    <div class="parallax-layer layer1"></div>
+    <div class="parallax-layer layer2"></div>
+
+    <!-- SLIDER -->
+    <div class="slider absolute w-full h-full">
+     <div class="slide active" style="background-image:url('img/bg/bg1.jpg');"></div>
+	 <div class="slide" style="background-image:url('img/bg/bg2.jpg');"></div>
+	 <div class="slide" style="background-image:url('img/bg/bg3.jpg');"></div>
+    </div>
+
+    <h1 class="hero-title absolute bottom-[25%] left-1/2 -translate-x-1/2 
+      text-white text-5xl md:text-6xl font-bold drop-shadow-xl">
+      Sweet & Aesthetic Cakes
+    </h1>
+
+    <a href="#menu" class="order-btn absolute bottom-[15%] left-1/2 -translate-x-1/2 
+      bg-pink-500 px-7 py-3 rounded-full text-white font-semibold drop-shadow-lg">
+      Lihat Menu
+    </a>
+	
+	
+<!-- SOCIAL ICONS (ONLY IG & WA) -->
+<div class="flex gap-6 absolute bottom-[8%] left-1/2 -translate-x-1/2 text-white text-3xl">
+
+  <!-- Instagram Icon -->
+  <a href="#contact" class="hover:text-pink-300 transition duration-300">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <!-- WhatsApp Icon -->
+  <a href="#contact" class="hover:text-green-300 transition duration-300">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+</div>
+  </header>
+
+ 
+
+ <!-- ABOUT -->
+  <section id="about" class="text-center py-20 px-4">
+    <h2 class="text-4xl text-pink-500 font-bold mb-4">Tentang Kami</h2>
+    <p class="max-w-xl mx-auto text-lg">
+      Cicaku Cake menghadirkan cake aesthetic, lembut, dan manis dengan vibe pink pastel.
+    </p>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="text-center px-4 py-20">
+    <h2 class="text-4xl text-pink-500 font-bold mb-6">Menu Best Seller</h2>
+
+    <div class="flex flex-wrap justify-center gap-6">
+      <div class="menu-item">
+        <img src="img/menu/menu1.jpg" class="w-full h-52 object-cover rounded-xl" />
+        <h3>Strawberry Soft Cake</h3>
+        <p>Rp 75.000</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/menu/menu2.jpg" class="w-full h-52 object-cover rounded-xl" />
+        <h3>Fluffy Pink Cream Cake</h3>
+        <p>Rp 85.000</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/menu/menu3.jpg" class="w-full h-52 object-cover rounded-xl" />
+        <h3>Sweet Berry Layer Cake</h3>
+        <p>Rp 95.000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="px-4 py-20 text-center">
+    <h2 class="text-4xl text-pink-500 font-bold mb-6">Gallery Cake</h2>
+
+    <div class="gallery-grid grid grid-cols-1 md:grid-cols-3 gap-4">
+	 <img src="img/gallery/g1.jpg" class="w-full h-64 object-cover" />
+	 <img src="img/gallery/g2.jpg" class="w-full h-64 object-cover" />
+	 <img src="img/gallery/g3.jpg" class="w-full h-64 object-cover" />
+	 <img src="img/gallery/g4.jpg" class="w-full h-64 object-cover" />
+	 <img src="img/gallery/g5.jpg" class="w-full h-64 object-cover" />
+	<img src="img/gallery/g6.jpg" class="w-full h-64 object-cover" />
+</div>
+
+  </section>
+
+  <!-- CONTACT -->
+<section id="contact" class="text-center py-20">
+  <h2 class="text-4xl text-pink-500 font-bold mb-4">Kontak</h2>
+  <p class="text-lg mb-6">Hubungi kami untuk custom cake atau info lengkap:</p>
+
+  <div class="flex flex-col md:flex-row justify-center gap-4">
+
+    <a href="https://wa.me/6281234567890"
+       target="_blank"
+       class="bg-green-500 text-white px-7 py-3 rounded-full font-semibold hover:bg-green-600">
+      WhatsApp
+    </a>
+
+    <a href="https://www.instagram.com/cicaku_cake"
+       target="_blank"
+       class="bg-pink-500 text-white px-7 py-3 rounded-full font-semibold hover:bg-pink-600">
+      Instagram
+    </a>
+
+    <a href="#lokasi"
+       class="bg-blue-500 text-white px-7 py-3 rounded-full font-semibold hover:bg-blue-600">
+      Lokasi Toko
+    </a>
+
+  </div>
+</section>
+<!-- LOKASI TOKO -->
+<section id="lokasi" class="py-20 text-center px-4">
+  <h2 class="text-4xl text-pink-500 font-bold mb-6">Lokasi Toko</h2>
+
+  <p class="mb-4 text-lg">Kunjungi toko kami di Google Maps:</p>
+
+  <a href="https://www.google.com/maps?q=Cicaku+Cake"
+     target="_blank"
+     class="bg-blue-500 text-white px-7 py-3 rounded-full font-semibold hover:bg-blue-600">
+    Buka Google Maps
+  </a>
+
+  <!-- MAP IFRAME -->
+  <div class="mt-8 flex justify-center">
+    <iframe
+      src="https://www.google.com/maps?q=Cicaku+Cake&output=embed"
+      class="w-full md:w-1/2 h-72 rounded-xl shadow-lg">
+    </iframe>
+  </div>
+</section>
+<!-- JAM OPERASIONAL -->
+<section id="jam" class="py-20 text-center px-4">
+  <h2 class="text-4xl text-pink-500 font-bold mb-6">Jam Operasional</h2>
+
+  <div class="max-w-md mx-auto bg-white shadow-xl p-6 rounded-2xl border border-pink-200">
+    <p class="text-lg">Senin - Jumat : <b>09.00 - 20.00</b></p>
+    <p class="text-lg">Sabtu - Minggu : <b>10.00 - 22.00</b></p>
+    <p class="text-lg mt-2 text-pink-500">*Tutup pada hari besar</p>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-pink-300 py-4 text-white text-center mt-10">
+    © 2026 Cicaku Cake | Pink Aesthetic Sweet Cakes
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/6281234567890"
+   target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 text-white px-4 py-3 rounded-full shadow-xl hover:bg-green-600 z-50">
+   💬 Chat
+</a>
+
+</body>
+</html>
